@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story Expander</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Story Expander</h1>
+            <p>Transform simple story seeds into rich narratives</p>
+        </header>
+
+        <div class="input-section">
+            <label for="story-seed">Enter your story seed:</label>
+            <textarea 
+                id="story-seed" 
+                placeholder="Example: A young boy enters a portal to another world"
+                rows="3"
+            ></textarea>
+            <button id="expand-btn">Expand Story</button>
+        </div>
+
+        <div class="loading" id="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Expanding your story...</p>
+        </div>
+
+        <div class="story-content" id="story-content" style="display: none;">
+            <div class="story-title-section">
+                <h1 id="story-title"></h1>
+            </div>
+            
+            <div class="story-section">
+                <h2>📖 Characters</h2>
+                <div id="characters"></div>
+            </div>
+
+            <div class="story-section">
+                <h2>🎭 Plot Arcs</h2>
+                <div id="plot-arcs"></div>
+            </div>
+
+            <div class="story-section">
+                <h2>🌍 World Building</h2>
+                <div id="world-building"></div>
+            </div>
+
+            <div class="multimedia-section">
+                <h2>🎨 Multimedia Assets</h2>
+                <div class="multimedia-controls">
+                    <button id="generate-concept-art" class="multimedia-btn">🎨 Generate Concept Art</button>
+                    <button id="generate-character-portraits" class="multimedia-btn">👤 Character Portraits</button>
+                    <button id="generate-mood-board" class="multimedia-btn">🎭 Mood Board</button>
+                </div>
+                <div id="multimedia-gallery" class="multimedia-gallery"></div>
+            </div>
+
+            <div class="export-section">
+                <h2>📄 Export Your Story</h2>
+                <div class="export-controls">
+                    <button id="export-pdf" class="export-btn">📄 Export as PDF</button>
+                    <button id="export-markdown" class="export-btn">📝 Export as Markdown</button>
+                </div>
+                <p class="export-note">Export your complete story with all characters, plot, world-building, and generated images.</p>
+            </div>
+
+            <div class="refinement-section">
+                <h2>✨ Refine Your Story</h2>
+                <textarea 
+                    id="refinement-input" 
+                    placeholder="Tell me what you'd like to change or expand on..."
+                    rows="3"
+                ></textarea>
+                <button id="refine-btn">Refine Story</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
